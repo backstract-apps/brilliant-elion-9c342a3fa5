@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: brilliant-elion-9c342a3fa5-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: brilliant-elion-9c342a3fa5
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
